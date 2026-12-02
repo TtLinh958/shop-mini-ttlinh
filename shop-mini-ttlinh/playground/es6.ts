@@ -1,5 +1,3 @@
-// Chạy thử file này bằng lệnh: node playground/es6.ts
-
 // 1. let / const (const: hằng số không thể gán lại; let: biến có thể thay đổi giá trị)
 const shopName = "ShopMini";
 let visitCount = 0;

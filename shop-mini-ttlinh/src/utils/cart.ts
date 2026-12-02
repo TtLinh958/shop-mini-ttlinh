@@ -1,4 +1,3 @@
-// src/utils/cart.ts
 import type { Product } from "../data/products";
 
 // Kiểu dữ liệu một món hàng trong giỏ: gồm sản phẩm và số lượng mua
