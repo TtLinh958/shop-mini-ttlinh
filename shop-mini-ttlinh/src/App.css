@@ -577,3 +577,192 @@ main section + section {
   background: #fee2e2;
   border-color: #fca5a5;
 }
+
+/* ---------- Lab 4: NavLink active, Status, Detail & CartTable ---------- */
+.nav a.active {
+  color: #5cc8f0;
+  font-weight: 700;
+  border-bottom: 2px solid #5cc8f0;
+  padding-bottom: 2px;
+}
+
+.status {
+  text-align: center;
+  padding: 48px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.status.error {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.status a {
+  color: #1f5fd1;
+  font-weight: 600;
+}
+
+.status a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Trang chi tiết 2 cột ---------- */
+.detail {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 36px;
+  align-items: start;
+  background: #fff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.detail img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.detail-info h1 {
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.detail-price {
+  font-size: 24px;
+}
+
+.detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.detail-actions input {
+  width: 80px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  text-align: center;
+}
+
+.detail-actions .btn {
+  margin-top: 0;
+  padding: 11px 24px;
+}
+
+/* ---------- Bảng giỏ hàng /cart ---------- */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.cart-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cart-table td a {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.cart-table td a:hover {
+  color: #1f5fd1;
+}
+
+.cart-summary {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  font-size: 18px;
+}
+
+.cart-summary strong {
+  color: #e07a1f;
+  font-size: 22px;
+}
+
+.cart-summary .btn {
+  margin-top: 0;
+  padding: 11px 22px;
+}
+
+@media (max-width: 768px) {
+  .detail {
+    grid-template-columns: 1fr;
+  }
+}
+/* ---------- Bài tập về nhà Lab 4 ---------- */
+.category-link {
+  color: #1f5fd1;
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+.category-link:hover {
+  text-decoration: underline;
+}
+
+.back-link {
+  margin-bottom: 16px;
+}
+
+.back-link a {
+  color: #1f5fd1;
+  font-weight: 600;
+}
+
+.back-link a:hover {
+  text-decoration: underline;
+}
+
+.related-section {
+  margin-top: 40px;
+}
+
+.clear-btn-inline {
+  margin-right: auto;
+  padding: 10px 18px;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.clear-btn-inline:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
